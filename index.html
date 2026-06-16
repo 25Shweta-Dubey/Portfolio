@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Shweta Dubey ✦ Siemens Scholar | Creative CS Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Add this to your head section -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@v13/icons/leetcode.svg" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="animated-bg"></div>
+<canvas class="wave-canvas" id="waveCanvas"></canvas>
+<div class="floating-particles" id="particlesContainer"></div>
+
+<div class="container">
+    <!-- Hero with image space (classy morphing shape) -->
+    <div class="hero-flex">
+        <div class="hero-text">
+            <h1 class="glow-name">Shweta Dubey</h1>
+            <div class="siemens-badge">
+                <i class="fas fa-star-of-life" style="color:#ff88dd;"></i> Siemens Scholar · Batch 10
+                <i class="fas fa-microchip" style="margin-left: 6px; color:#5bc0ff;"></i>
+            </div>
+            <div class="typewriter-sub" style="margin: 1rem 0 0.8rem 0;">
+                &gt; Computer Science Engineer | Java · DSA · MERN
+            </div>
+            <div class="bio-creative">
+                <p>
+                    <span class="wave-hand">👋</span> <strong class="highlight">Hello! I'm Shweta</strong> 
+                    — a Computer Science & Engineering 2026 graduate who believes that <span class="glow-text">great ideas + creative code = magic</span> ✨
+                </p>
+                <p>
+                    🎯 I love bringing ideas to life on the internet — from <span class="pink-glow">full-stack web apps with MERN</span> 
+                    to solving logical puzzles with <span class="blue-glow">Java & DSA</span>. 
+                    For me, coding isn't just syntax — it's <strong>storytelling, problem-solving, and pure joy</strong>.
+                </p>
+                <p>
+                    🧠 <strong>My toolbelt:</strong> Strong foundation in <span class="skill-highlight">Java, OOPs, DSA</span> + 
+                    backend  with <span class="skill-highlight">Spring Boot</span>. I love peeking under the hood — 
+                    understanding how systems work and turning ideas into <strong>real, working projects</strong>.
+                </p>
+                <p>
+                    🌙 Whether it's debugging at 2 AM (coffee in hand ☕), designing clean UIs, or falling into a 
+                    <span class="neon-text">tech rabbit hole</span> out of pure curiosity — I genuinely enjoy 
+                    the <strong>journey of leveling up</strong> every single day 🚀
+                </p>
+                <p class="fun-signature">
+                    ⚡ <strong>Adaptable · Curious · Code-obsessed</strong> ⚡<br>
+                    <span class="tiny-quote">"Building tomorrow, one commit at a time."</span>
+                </p>
+            </div>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                <a href="#projects" class="btn-neon"><i class="fas fa-caret-right"></i> Explore Work</a>
+                <a href="#contact" class="btn-neon"><i class="fas fa-paper-plane"></i> Let's Connect</a>
+            </div>
+        </div>
+        <!-- Classy image space: morphing shape with avatar placeholder -->
+        <div class="image-space">
+            <div class="hexagon-frame">
+                <div class="image-placeholder">
+                    <img src="images/Shweta.jpeg" alt="Shweta Dubey" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Section: Java, DSA, OOP, MERN, Spring Boot -->
+    <div class="neon-card">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 1rem;">
+            <i class="fas fa-cogs" style="color: #ff88dd; font-size: 1.7rem;"></i>
+            <h2 style="font-size: 1.6rem; font-weight: 600;">technical_expertise()</h2>
+        </div>
+        <div class="skills-grid">
+            <span class="skill-tag"><i class="fab fa-java"></i> Java (Core + OOP)</span>
+            <span class="skill-tag"><i class="fas fa-project-diagram"></i> DSA in Java</span>
+            <span class="skill-tag"><i class="fas fa-microchip"></i> OOP Principles</span>
+            <span class="skill-tag"><i class="fab fa-react"></i>Explored MERN Stack</span>
+            <span class="skill-tag"><i class="fas fa-leaf"></i> Spring Boot</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> MongoDB / MySQL</span>
+            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fas fa-code-branch"></i> REST APIs</span>
+            <span class="skill-tag"><i class="fas fa-graduation-cap"></i> DBMS · OS</span>
+        </div>
+    </div>
+
+    <!-- Projects Section: 3 main projects -->
+    <div id="projects">
+        <div class="section-title">
+            <i class="fas fa-laptop-code"></i> featured_projects
+            <i class="fas fa-heart" style="font-size: 1.2rem; color:#ff66c0;"></i>
+        </div>
+        <div class="projects-grid">
+            <!-- Emergency Handler MERN + Geo + Twilio -->
+            <div class="project-card" data-project="sosafe">
+                <div class="project-icon"><i class="fas fa-ambulance" style="color:#ff88dd;"></i></div>
+                <h3 style="font-size: 1.4rem;">SOSafe — Emergency Handler</h3>
+                <p style="margin: 0.6rem 0; color: #c0ceff;">Real-time web platform using MERN stack + Geolocation API & Twilio. Sends SOS alerts with live coordinates to emergency contacts via SMS.</p>
+                <div class="skills-grid" style="margin: 0.8rem 0;">
+                    <span class="tech-badge">React.js</span>
+                    <span class="tech-badge">Node/Express</span>
+                    <span class="tech-badge">MongoDB</span>
+                    <span class="tech-badge">Twilio API</span>
+                    <span class="tech-badge">Geolocation</span>
+                </div>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button class="btn-neon project-trigger" style="font-size:0.8rem;" data-project="sosafe"><i class="fas fa-play"></i> Live Demo</button>
+                </div>
+            </div>
+           
+            <!-- DSA Visualizer: Arrays, Stacks, Queues -->
+            <div class="project-card" data-project="algovision">
+                <div class="project-icon"><i class="fas fa-chart-simple" style="color:#5bc0ff;"></i></div>
+                <h3 style="font-size: 1.4rem;">AlgoVision — DSA Visualizer</h3>
+                <p style="margin: 0.6rem 0; color: #c0ceff;">Interactive visualization for Arrays, Stacks, Queues. Step-by-step operations (push/pop, enqueue/dequeue) to understand core data structures.</p>
+                <div class="skills-grid" style="margin: 0.8rem 0;">
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">Canvas API</span>
+                    <span class="tech-badge">Java Logic</span>
+                    <span class="tech-badge">CSS Grid</span>
+                </div>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button class="btn-neon project-trigger" style="font-size:0.8rem;" data-project="algovision"><i class="fas fa-eye"></i> Live Demo</button>
+                </div>
+            </div>
+            
+            <!-- Spring Boot Microservice -->
+            <div class="project-card" data-project="tasksphere">
+                <div class="project-icon"><i class="fab fa-spring" style="color:#6db33f; text-shadow:0 0 5px;"></i></div>
+                <h3 style="font-size: 1.4rem;">TaskSphere — Spring Boot API</h3>
+                <p style="margin: 0.6rem 0; color: #c0ceff;">RESTful backend with Spring Boot, JPA, PostgreSQL. Features JWT authentication, task management and role-based access control.</p>
+                <div class="skills-grid" style="margin: 0.8rem 0;">
+                    <span class="tech-badge">Spring Boot</span>
+                    <span class="tech-badge">JPA/Hibernate</span>
+                    <span class="tech-badge">PostgreSQL</span>
+                    <span class="tech-badge">JWT</span>
+                </div>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button class="btn-neon project-trigger" style="font-size:0.8rem;" data-project="tasksphere"><i class="fas fa-cloud-arrow-up"></i> Explore</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Siemens Scholar & Achievements -->
+    <div class="neon-card" style="background: linear-gradient(125deg, rgba(255,68,204,0.05), rgba(0,200,255,0.02));">
+        <div style="display: flex; gap: 15px; align-items: center; flex-wrap: wrap;">
+            <i class="fas fa-award" style="font-size: 2.5rem; color: #ff88dd;"></i>
+            <div>
+                <h3 style="font-size: 1.4rem;">🏅 Siemens Scholar — Batch 10</h3>
+                <p style="color: #cad5ff;">Recognized for outstanding academic performance & technical potential. Part of elite cohort focused on innovation and engineering excellence.</p>
+                <div class="skills-grid" style="margin-top: 12px;">
+                    <span class="skill-tag"><i class="fas fa-university"></i> Ripe Consulting Services</span>
+                    <span class="skill-tag"><i class="fas fa-certificate"></i> Growth Center</span>
+                    <span class="skill-tag"><i class="fas fa-database"></i> Industry ready trainings</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact & Social Section -->
+    <div id="contact" style="margin-top: 2rem;">
+        <div class="section-title">
+            <i class="fas fa-envelope-open-text"></i> collab & connect
+        </div>
+        <div class="neon-card">
+            <p style="margin-bottom: 1.2rem;">💡 Open to Software Engineer roles, internships, and impactful collaborations. Let's create tech that matters!</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 1.5rem;">
+                <a href="https://github.com/25Shweta-Dubey" class="contact-link"><i class="fab fa-github"></i> github.com/shweta-codes</a>
+                <a href="https://www.linkedin.com/in/shweta-dubey-0945941b7/" class="contact-link"><i class="fab fa-linkedin-in"></i> linkedin.com/in/shweta-dubey</a>
+                <a href="#" class="contact-link"><i class="fas fa-envelope"></i>25sdshwetadubey@gmail.com</a>
+                <a href="https://leetcode.com/u/sdshwetadubey/" class="contact-link"><i class="fas fa-code"></i>LeetCode</a>
+            </div>
+            <div id="toastMsg" style="margin-top: 12px; font-size: 0.75rem; color: #ff88dd;"></div>
+        </div>
+    </div>
+
+
+    <footer>
+        <!-- Feedback Form Section -->
+<div id="feedback" style="margin-top: 2rem;">
+    <div class="section-title">
+        <i class="fas fa-comment-dots"></i> feedback & suggestions
+        <i class="fas fa-star" style="font-size: 1.2rem; color:#FFD700;"></i>
+    </div>
+    <div class="neon-card feedback-form-container">
+        <p style="margin-bottom: 1.5rem; color: #cddcff;">
+            <i class="fas fa-heart" style="color:#ff88dd;"></i> 
+            I'd love to hear your thoughts! Feel free to share feedback, suggestions, or just say hello 👋
+        </p>
+        
+        <form id="feedbackForm" class="feedback-form">
+            <!-- Name -->
+            <div class="form-group">
+                <label for="feedbackName">
+                    <i class="fas fa-user"></i> Your Name
+                </label>
+                <input type="text" id="feedbackName" name="name" placeholder="Enter your name" required>
+            </div>
+            
+            <!-- Email -->
+            <div class="form-group">
+                <label for="feedbackEmail">
+                    <i class="fas fa-envelope"></i> Email Address
+                </label>
+                <input type="email" id="feedbackEmail" name="email" placeholder="your@email.com" required>
+            </div>
+            
+            <!-- Rating -->
+            <div class="form-group">
+                <label for="feedbackRating">
+                    <i class="fas fa-star"></i> Rate Your Experience
+                </label>
+                <div class="rating-stars">
+                    <input type="radio" name="rating" id="star5" value="5">
+                    <label for="star5" class="star-label"><i class="fas fa-star"></i></label>
+                    
+                    <input type="radio" name="rating" id="star4" value="4">
+                    <label for="star4" class="star-label"><i class="fas fa-star"></i></label>
+                    
+                    <input type="radio" name="rating" id="star3" value="3">
+                    <label for="star3" class="star-label"><i class="fas fa-star"></i></label>
+                    
+                    <input type="radio" name="rating" id="star2" value="2">
+                    <label for="star2" class="star-label"><i class="fas fa-star"></i></label>
+                    
+                    <input type="radio" name="rating" id="star1" value="1" required>
+                    <label for="star1" class="star-label"><i class="fas fa-star"></i></label>
+                </div>
+                <span id="ratingText" style="font-size:0.8rem; color:#8899cc; margin-top:5px; display:block;">Select a rating</span>
+            </div>
+            
+            <!-- Feedback Type -->
+            <div class="form-group">
+                <label><i class="fas fa-tag"></i> Feedback Type</label>
+                <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="feedbackType" value="suggestion"> Suggestion
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="feedbackType" value="bug"> Bug Report
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="feedbackType" value="praise"> Praise
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="feedbackType" value="collab"> Collaboration
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="feedbackType" value="other"> Other
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Message -->
+            <div class="form-group">
+                <label for="feedbackMessage">
+                    <i class="fas fa-pen"></i> Your Message
+                </label>
+                <textarea id="feedbackMessage" name="message" rows="5" 
+                          placeholder="Share your thoughts, suggestions, or questions..." required></textarea>
+            </div>
+            
+            <!-- Submit Button -->
+            <button type="submit" class="btn-neon submit-btn" style="width:100%; justify-content:center; font-size:1rem;">
+                <i class="fas fa-paper-plane"></i> Send Feedback
+            </button>
+            
+            <div id="feedbackStatus" style="margin-top: 1rem; text-align:center;"></div>
+        </form>
+    </div>
+        <i class="fas fa-code" style="color:#ff88dd;"></i> Shweta Dubey — crafting code with curiosity <br>
+        <span style="font-size: 0.7rem;">"Building the future, one data structure at a time."</span>
+    </footer>
+</div>
+
+<!-- ====== PROJECT OVERLAY (INFO + IMAGES) ====== -->
+<div class="project-overlay" id="projectOverlay">
+    <div class="overlay-card">
+        <button class="overlay-close" id="overlayClose"><i class="fas fa-times"></i></button>
+        <div id="overlayContent">
+            <!-- dynamically filled by JS -->
+        </div>
+    </div>
+</div>
+</div>
+
+<script>
+    // ====== PROJECT DATA ======
+    const projectData = {
+        sosafe: {
+            title: 'SOSafe — Emergency Handler',
+            demoLink: 'https://sosafe-demo.vercel.app',
+            description: 'A real-time emergency response platform built with the MERN stack. It uses the Geolocation API to fetch live coordinates and Twilio to send instant SMS alerts to emergency contacts. The dashboard shows real-time location tracking and alert history.',
+            images: [
+                { 
+                    src: 'images/FullUI.png',  // FIXED: forward slash
+                    alt: 'Full UI Screenshot',
+                  
+                },
+                { 
+                    src: 'images/voice.png',  // FIXED: forward slash
+                    alt: 'Fake Calculator Screen',
+                    
+                },
+                { 
+                    src: 'images/Silent.png',  // FIXED: forward slash
+                    alt: 'Silent Trigger',
+                   
+                },
+                { 
+                    src: 'images/SOS (1).png',  // FIXED: forward slash
+                    alt: 'SOS Button',
+                    
+                }
+            ],
+            tags: ['React.js', 'Node.js', 'MongoDB', 'Twilio API', 'Geolocation', 'Real-time']
+        },
+        algovision: {
+            title: 'AlgoVision — DSA Visualizer',
+            demoLink: 'https://algovision-demo.vercel.app',
+            description: 'Interactive visualization tool for understanding core data structures like Arrays, Stacks, and Queues. Watch step-by-step operations (push/pop, enqueue/dequeue) come to life with visual animations. Built with pure JavaScript and Canvas API.',
+            images: [
+                { 
+                    src: 'images/Data (1).png',  // FIXED: forward slash
+                    alt: 'Full UI Screenshot',
+                    
+                },
+                { 
+                    src: 'images/Data (2).png',  // FIXED: forward slash
+                    alt: 'Fake Calculator Screen',
+                
+                },
+                { 
+                    src: 'images/Data (3).png',  // FIXED: forward slash
+                    alt: 'Silent Trigger',
+                 
+                },
+            ],
+            tags: ['JavaScript', 'Canvas API', 'DSA', 'Visualization', 'Interactive']
+        },
+        tasksphere: {
+            title: 'TaskSphere — Spring Boot API',
+            demoLink: 'https://tasksphere-api.herokuapp.com',
+            description: 'A robust RESTful API built with Spring Boot, JPA, and PostgreSQL. Features include JWT authentication, role-based access control (USER/ADMIN), task management with CRUD operations, and comprehensive error handling.',
+            images: [
+                { icon: 'fa-code', label: 'API Docs' },
+                { icon: 'fa-database', label: 'PostgreSQL' },
+                { icon: 'fa-shield-alt', label: 'JWT Auth' },
+                { icon: 'fa-tasks', label: 'Task Manager' }
+            ],
+            tags: ['Spring Boot', 'JPA/Hibernate', 'PostgreSQL', 'JWT', 'REST API']
+        }
+    };
+
+    // ====== OVERLAY FUNCTIONS ======
+    const overlay = document.getElementById('projectOverlay');
+    const overlayContent = document.getElementById('overlayContent');
+    const overlayClose = document.getElementById('overlayClose');
+
+    function openProjectOverlay(projectId) {
+        const data = projectData[projectId];
+        if (!data) return;
+
+        // Build HTML content - NOW HANDLES BOTH IMAGES AND ICONS
+        let imagesHTML = data.images.map(img => {
+            // Check if it's an image with src
+            if (img.src) {
+                return `
+                    <div class="overlay-img-placeholder" style="position:relative; overflow:hidden;">
+                        <img src="${img.src}" alt="${img.alt || 'Project screenshot'}" 
+                             style="width:100%; height:100%; object-fit:cover; border-radius:24px;">
+                        <span style="position:absolute; bottom:8px; left:50%; transform:translateX(-50%); 
+                             background:rgba(0,0,0,0.7); padding:2px 12px; border-radius:20px; 
+                             font-size:0.6rem; color:#fff; white-space:nowrap;">
+                            ${img.label || ''}
+                        </span>
+                    </div>
+                `;
+            } else {
+                // Fallback to icon
+                return `
+                    <div class="overlay-img-placeholder">
+                        <i class="fas ${img.icon || 'fa-image'}"></i>
+                        <span>${img.label || 'Image'}</span>
+                        <span style="font-size:0.5rem; opacity:0.3;">📸 add your image</span>
+                    </div>
+                `;
+            }
+        }).join('');
+
+        let tagsHTML = data.tags.map(tag => 
+            `<span class="overlay-tag">${tag}</span>`
+        ).join('');
+
+        overlayContent.innerHTML = `
+            <h2 class="overlay-title">${data.title}</h2>
+            <a href="${data.demoLink}" target="_blank" class="overlay-demo-link">
+                <i class="fas fa-external-link-alt"></i> ${data.demoLink}
+            </a>
+            <div class="overlay-description">${data.description}</div>
+            <div class="overlay-images">${imagesHTML}</div>
+            <div class="overlay-tags">${tagsHTML}</div>
+            <div style="margin-top: 1rem; display: flex; gap: 10px; flex-wrap: wrap;">
+                <a href="${data.demoLink}" target="_blank" class="btn-neon" style="font-size:0.8rem;">
+                    <i class="fas fa-play"></i> Launch Demo
+                </a>
+                <a href="#" class="btn-neon" style="font-size:0.8rem; border-color:#5bc0ff66;">
+                    <i class="fas fa-code"></i> Source Code
+                </a>
+            </div>
+        `;
+
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeProjectOverlay() {
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    // ====== EVENT LISTENERS ======
+    // Close button
+    overlayClose.addEventListener('click', closeProjectOverlay);
+
+    // Click outside to close
+    overlay.addEventListener('click', function(e) {
+        if (e.target === overlay) {
+            closeProjectOverlay();
+        }
+    });
+
+    // ESC key to close
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && overlay.classList.contains('active')) {
+            closeProjectOverlay();
+        }
+    });
+
+    // All project trigger buttons
+    document.querySelectorAll('.project-trigger').forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.stopPropagation();
+            const projectId = this.getAttribute('data-project');
+            openProjectOverlay(projectId);
+        });
+    });
+
+    // ====== WAVE CANVAS ======
+    const canvas = document.getElementById('waveCanvas');
+    const ctx = canvas.getContext('2d');
+    let width, height, time = 0;
+
+    function resizeCanvas() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width;
+        canvas.height = height;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function drawWaves() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, width, height);
+        ctx.globalAlpha = 0.3;
+        for (let i = 0; i < 3; i++) {
+            ctx.beginPath();
+            const offset = i * 1.8;
+            for (let x = 0; x < width; x += 20) {
+                const y = height * 0.3 + Math.sin(x * 0.008 + time + offset) * 60 + Math.cos(x * 0.015 + time * 0.8) * 30;
+                if (x === 0) ctx.moveTo(x, y);
+                else ctx.lineTo(x, y);
+            }
+            ctx.strokeStyle = i === 0 ? '#ff88dd' : (i === 1 ? '#5bc0ff' : '#aa66ff');
+            ctx.lineWidth = 1.8;
+            ctx.stroke();
+        }
+        ctx.globalAlpha = 0.15;
+        for (let i = 0; i < 2; i++) {
+            ctx.beginPath();
+            for (let x = 0; x < width; x += 30) {
+                const y = height * 0.7 + Math.sin(x * 0.006 + time * 1.2 + i) * 70;
+                if (x === 0) ctx.moveTo(x, y);
+                else ctx.lineTo(x, y);
+            }
+            ctx.strokeStyle = '#ffaa44';
+            ctx.stroke();
+        }
+        time += 0.02;
+        requestAnimationFrame(drawWaves);
+    }
+    drawWaves();
+
+    // ====== FLOATING PARTICLES ======
+    const particlesContainer = document.getElementById('particlesContainer');
+    function createFloatingParticle() {
+        const particle = document.createElement('div');
+        particle.classList.add('particle');
+        const size = Math.random() * 4 + 2;
+        particle.style.width = `${size}px`;
+        particle.style.height = `${size}px`;
+        particle.style.left = `${Math.random() * 100}%`;
+        particle.style.top = `${Math.random() * 100}%`;
+        particle.style.animationDuration = `${Math.random() * 10 + 8}s`;
+        particle.style.animationDelay = `${Math.random() * 5}s`;
+        particlesContainer.appendChild(particle);
+        setTimeout(() => particle.remove(), 12000);
+    }
+    setInterval(createFloatingParticle, 700);
+
+    // ====== RESUME BUTTON ======
+    const resumeBtn = document.getElementById('resumeBtn');
+    const toast = document.getElementById('toastMsg');
+    if (resumeBtn) {
+        resumeBtn.addEventListener('click', () => {
+            toast.innerHTML = "✨📄 Shweta_Dubey_Resume.pdf (simulated) — Feel free to reach out via email! ✨";
+            setTimeout(() => { toast.innerHTML = ""; }, 2800);
+        });
+    }
+
+    // ====== SMOOTH SCROLL ======
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if (targetId && targetId !== "#") {
+                const target = document.querySelector(targetId);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        });
+    });
+
+    // ====== FEEDBACK FORM HANDLING ======
+const feedbackForm = document.getElementById('feedbackForm');
+const feedbackStatus = document.getElementById('feedbackStatus');
+
+// Rating stars interaction
+const ratingInputs = document.querySelectorAll('input[name="rating"]');
+const ratingText = document.getElementById('ratingText');
+
+ratingInputs.forEach(input => {
+    input.addEventListener('change', function() {
+        const ratingMap = {
+            '5': '⭐ Excellent! I loved it!',
+            '4': '😊 Great! Very good experience.',
+            '3': '👍 Good! Nice work.',
+            '2': '🤔 Okay, needs some improvement.',
+            '1': '😕 Needs work, but I see potential.'
+        };
+        ratingText.textContent = ratingMap[this.value] || 'Select a rating';
+        ratingText.style.color = '#FFD700';
+    });
+});
+
+// Form submission
+feedbackForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    // Get form data
+    const formData = new FormData(this);
+    const name = formData.get('name');
+    const email = formData.get('email');
+    const rating = formData.get('rating');
+    const message = formData.get('message');
+    
+    // Get selected feedback types
+    const feedbackTypes = [];
+    document.querySelectorAll('input[name="feedbackType"]:checked').forEach(cb => {
+        feedbackTypes.push(cb.value);
+    });
+    
+    // Validation
+    if (!name || !email || !message) {
+        feedbackStatus.innerHTML = `
+            <div class="feedback-error">
+                <i class="fas fa-exclamation-circle"></i> Please fill in all required fields.
+            </div>
+        `;
+        return;
+    }
+    
+    if (!rating) {
+        feedbackStatus.innerHTML = `
+            <div class="feedback-error">
+                <i class="fas fa-exclamation-circle"></i> Please select a rating.
+            </div>
+        `;
+        return;
+    }
+    
+    // Show loading state
+    const submitBtn = document.querySelector('.submit-btn');
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+    submitBtn.disabled = true;
+    
+    // Simulate sending (replace with actual API call)
+    setTimeout(() => {
+        // Success message
+        feedbackStatus.innerHTML = `
+            <div class="feedback-success">
+                <i class="fas fa-check-circle"></i> 
+                Thank you <strong>${name}</strong>! 🎉 Your feedback has been received.
+                ${feedbackTypes.length > 0 ? `<br><span style="font-size:0.8rem;">Feedback type: ${feedbackTypes.join(', ')}</span>` : ''}
+                <br><span style="font-size:0.8rem;">Rating: ${'⭐'.repeat(parseInt(rating))}</span>
+                <br><span style="font-size:0.7rem; opacity:0.7;">I'll get back to you at ${email} soon! 💫</span>
+            </div>
+        `;
+        
+        // Reset form
+        feedbackForm.reset();
+        ratingText.textContent = 'Select a rating';
+        ratingText.style.color = '#8899cc';
+        
+        // Clear status after 8 seconds
+        setTimeout(() => {
+            feedbackStatus.innerHTML = '';
+        }, 8000);
+        
+        // Reset button
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+        
+        // Log to console (for testing)
+        console.log('Feedback Received:', {
+            name,
+            email,
+            rating,
+            feedbackTypes,
+            message
+        });
+        
+    }, 1500);
+});
+
+    console.log("%c✨ Shweta Dubey | Siemens Scholar | Creative Portfolio with Demo Overlay ✨", "color: #ff88dd; font-size: 14px; font-weight: bold;");
+    console.log("%c💖 Click 'Live Demo' or 'Explore' to see project details with images!", "color: #5bc0ff");
+</script>
+</body>
+</html>
